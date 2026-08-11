@@ -1,0 +1,31 @@
+{
+  "name": "x-reach-dna-agent",
+  "version": "1.0.0",
+  "title": "X Reach DNA Agent",
+  "price_inr": 2499,
+  "required_files": [
+    "README.md",
+    "LICENSE.txt",
+    "config.example.yaml",
+    "docs/00-overview.md",
+    "docs/01-data-import.md",
+    "docs/02-metrics-glossary.md",
+    "docs/03-privacy-readonly.md",
+    "docs/04-interpretation-guide.md",
+    "data/sample_posts.csv",
+    "data/schema.md",
+    "scripts/analyze_reach.py",
+    "scripts/validate_pack.py",
+    "skills/reach-analyst.SKILL.md",
+    "skills/draft-from-winners.SKILL.md",
+    "skills/weekly-dna-review.SKILL.md",
+    "prompts/summarize-dna.md",
+    "prompts/draft-grounded-posts.md",
+    "prompts/topic-label.md",
+    "templates/dna-report.md",
+    "templates/draft-batch.md",
+    "templates/experiment-log.md",
+    "examples/sample-dna-report.md",
+    "examples/sample-drafts.md"
+  ]
+}

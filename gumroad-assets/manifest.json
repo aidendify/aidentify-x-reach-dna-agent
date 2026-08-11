@@ -1,0 +1,35 @@
+{
+  "slug": "x-reach-dna-agent",
+  "title": "X Reach DNA Agent",
+  "tagline": "Own-account X analytics: formats, lengths, topics, times + grounded drafts",
+  "created_at": "2026-08-11T19:44:27Z",
+  "specs": {
+    "thumbnail": {
+      "path": "/opt/data/aidentify/products/x-reach-dna-agent/gumroad-assets/thumbnail-600.png",
+      "size": [
+        600,
+        600
+      ],
+      "use": "Gumroad product thumbnail / icon"
+    },
+    "cover": {
+      "path": "/opt/data/aidentify/products/x-reach-dna-agent/gumroad-assets/cover-1280x720.png",
+      "size": [
+        1280,
+        720
+      ],
+      "use": "Gumroad product cover / banner (16:9)"
+    }
+  },
+  "public_urls": {
+    "cover": "https://raw.githubusercontent.com/aidendify/aidentify-x-reach-dna-agent/main/gumroad-assets/cover-1280x720.png",
+    "thumbnail": "https://raw.githubusercontent.com/aidendify/aidentify-x-reach-dna-agent/main/gumroad-assets/thumbnail-600.png"
+  },
+  "upload_notes": [
+    "Generate \u2192 git push gumroad-assets/ \u2192 API upload with public raw URLs",
+    "POST /products/:id/covers url=<cover>",
+    "POST /products/:id/thumbnail url=<thumb>",
+    "Fallback: Gumroad UI Cover + Thumbnail upload",
+    "Avoid # $ + & ; : % in filenames (Gumroad known issue)"
+  ]
+}

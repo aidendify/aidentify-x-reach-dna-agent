@@ -1,0 +1,19 @@
+X Reach DNA Agent — License (v1.0)
+
+Copyright (c) 2026 AIdentify
+
+You MAY:
+- Use all scripts, skills, templates, and docs for personal or commercial operation of your own social accounts.
+- Modify files for internal workflows.
+- Run analysis on your own exported data.
+
+You may NOT:
+- Resell or republish this pack (or a thin derivative) as a competing product.
+- Use the pack to scrape or analyze accounts you do not own or lack authorization to access.
+- Claim affiliation with X Corp / Twitter or AIdentify endorsement of your outputs.
+
+THE SOFTWARE AND DOCUMENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+No guarantee of reach, revenue, or platform API availability.
+
+Human judgment required before any public posting.
+Analysis is intended for read-only use of data you legitimately control.

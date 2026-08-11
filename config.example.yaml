@@ -1,0 +1,32 @@
+# X Reach DNA — config example
+# Copy to config.yaml and edit.
+
+account:
+  label: "my-x-handle"
+  timezone_note: "CSV timestamps are interpreted as stored; convert to local before import if needed."
+
+paths:
+  posts_csv: "./data/my_posts.csv"
+  output_dir: "./out"
+
+analysis:
+  top_quartile: 75          # percentile threshold for "winners"
+  min_posts_per_bucket: 2   # ignore tiny buckets when ranking (script still reports n=1)
+  length_buckets:
+    - "≤80"
+    - "81–160"
+    - "161–280"
+    - "281+"
+
+drafting:
+  batch_size: 5
+  must_cite_source_posts: true
+  human_approve_before_post: true
+  voice_notes: >
+    Practical, founder-operator. No hype words (game-changer, unleash, delve).
+    Prefer concrete claims tied to my past posts.
+
+privacy:
+  local_only: true
+  allow_network: false
+  write_to_x: false
